@@ -8,6 +8,22 @@
         "type": "tabs",
         "children": [
           {
+            "id": "2f6d09545a545f29",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "quick notes/ChatGPT Plus - precos, modelos e limites.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "ChatGPT Plus - precos, modelos e limites"
+            }
+          },
+          {
             "id": "94a42134c3cc2dac",
             "type": "leaf",
             "pinned": true,
@@ -231,8 +247,9 @@
       "smart-lookup:Smart Lookup: Open lookup view": false
     }
   },
-  "active": "94a42134c3cc2dac",
+  "active": "2f6d09545a545f29",
   "lastOpenFiles": [
+    "quick notes/hermes_flow.md",
     "Ideias/mapa-mental-7-ideias-renda-passiva-2027.md",
     "daily/2026-11-30.md",
     "Atlantico/Conexão Growth/2026-11-30.md",
@@ -241,7 +258,6 @@
     "Youtube/Build AI Scraping Agent Hermes Oxylabs.md",
     "Idiomas/Ingles",
     "Idiomas",
-    "quick notes/hermes_flow.md",
     "quick notes/ChatGPT Plus - precos, modelos e limites.md",
     "daily/2026-11-26.md",
     "Atlantico/Conexão Growth",
