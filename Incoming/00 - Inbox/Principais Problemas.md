@@ -1,6 +1,0 @@
-# Usar IA com Eficiência
-
-
-
-
-
