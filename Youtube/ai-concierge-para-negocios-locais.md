@@ -71,3 +71,6 @@ Entrevista com Bob Brennan sobre a criação de um serviço de concierge com IA 
 ## Ressalvas
 
 O canal divulga e usa links de afiliado para GoHighLevel, e o convidado promove seus próprios serviços. Receita, conversão e margens são relatos e estimativas do episódio; a descrição oficial informa que os exemplos são educacionais, não constituem aconselhamento financeiro, empresarial ou jurídico e não garantem resultados. Avalie custos, privacidade, precisão do agente e necessidade de atendimento humano antes de implementar.
+
+
+## Anotaçõe
