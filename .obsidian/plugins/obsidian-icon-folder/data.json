@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "FasBrain",
+      "📘",
+      "🔥",
       "FasHeartCirclePlus",
-      "FasBoxTissue",
-      "📬",
-      "LiImage",
-      "LiComputer"
+      "FasBoxTissue"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -34,5 +34,8 @@
     "debugMode": false,
     "useInternalPlugins": false
   },
-  "MMI": "FasHeartCirclePlus"
+  "MMI": "FasHeartCirclePlus",
+  "Emunex": "🔥",
+  "daily": "📘",
+  "Hardskills": "FasBrain"
 }
