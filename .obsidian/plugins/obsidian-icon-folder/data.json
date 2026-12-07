@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
-      "FasBrain",
-      "📘",
-      "🔥",
-      "FasHeartCirclePlus",
-      "FasBoxTissue"
+      "LiTriangle",
+      "FabYoutube",
+      "LiMessageCircleMore",
+      "LiToolCase",
+      "🧠"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -37,5 +37,9 @@
   "MMI": "FasHeartCirclePlus",
   "Emunex": "🔥",
   "daily": "📘",
-  "Hardskills": "FasBrain"
+  "Hardskills": "LiToolCase",
+  "Ideias": "🧠",
+  "Idiomas": "LiMessageCircleMore",
+  "Youtube": "FabYoutube",
+  "Atlantico": "LiTriangle"
 }
