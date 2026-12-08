@@ -11,10 +11,14 @@
             "id": "ccf4df4b692a4451",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Emunex/confs.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "confs"
             }
           }
         ]
@@ -51,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "creden",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -212,6 +216,10 @@
   },
   "active": "ccf4df4b692a4451",
   "lastOpenFiles": [
+    "MMI/Untitled 1.base",
+    "Emunex/confs.md",
+    "MMI/Untitled.base",
+    "Ideias/mapa-mental-7-ideias-renda-passiva-2027.md",
     "Business Machine/01-ideia/chatbot.md",
     "Business Machine/01-ideia/confs.md",
     "Business Machine/01-ideia/Venda de Produtos Personalizados.md",
@@ -236,9 +244,6 @@
     "Idiomas/Ingles/2026-11-30-English-Report.md",
     "Idiomas/Ingles/2026-12-01-English-Report.md",
     "Idiomas/Ingles/2026-12-02-English-Report.md",
-    "Idiomas/Ingles/Untitled.md",
-    "quick notes/ChatGPT Plus - precos, modelos e limites.md",
-    "Youtube/the-most-passive-business-you-can-start-with-20.md",
     "Idiomas/Ingles",
     "Idiomas",
     "Atlantico/Conexão Growth",
@@ -247,7 +252,6 @@
     "Atlantico/Semana da Inovacao",
     "Apple Notes/Financas",
     "Apple Notes/Contas",
-    "Apple Notes/Casa",
     "images/placa mãe x570 aorus extreme.jpeg",
     "images/image.png",
     "images/image 1.png",
